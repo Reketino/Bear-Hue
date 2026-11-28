@@ -75,7 +75,7 @@ class MainWindow(ctk.CTk):
             fill="both", 
             expand=True, 
             padx=15, 
-            pady=(5, 10)
+            pady=(5, 10),
         )
         
         self.apply_theme()
