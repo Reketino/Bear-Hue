@@ -79,10 +79,7 @@ class MainWindow(ctk.CTk):
         )
         
         self.apply_theme()
-        
-        if self.bear_mode:
-            self.enable_bear_mode()
-        
+                
         self.refresh()
         self.open_settings()
         
