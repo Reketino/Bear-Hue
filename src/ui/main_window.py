@@ -84,6 +84,7 @@ class MainWindow(ctk.CTk):
         self.open_settings()
         
     def apply_theme(self) -> None:
+        """Apply the currently selected theme to the main window."""
         self.configure(fg_color="#101010")
         self.controls.glow.configure(fg_color="transparent")
         self.scenes.set_bear_mode(False)
