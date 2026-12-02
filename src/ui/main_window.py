@@ -91,6 +91,8 @@ class MainWindow(ctk.CTk):
             bear_mode=self.bear_mode,
         )
         
+        theme = self.theme
+        
         self.configure(fg_color="#101010")
         self.controls.glow.configure(fg_color="transparent")
         self.scenes.set_bear_mode(False)
