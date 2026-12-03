@@ -93,7 +93,8 @@ class MainWindow(ctk.CTk):
         
         theme = self.theme
         
-        self.configure(fg_color="#101010")
+        self.configure(fg_color=theme.background)
+        
         self.controls.glow.configure(fg_color="transparent")
         self.scenes.set_bear_mode(False)
         self.brightness.slider.configure(
