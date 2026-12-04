@@ -95,28 +95,8 @@ class MainWindow(ctk.CTk):
         
         self.configure(fg_color=theme.background)
         
-        self.controls.glow.configure(fg_color="transparent")
-        self.scenes.set_bear_mode(False)
-        self.brightness.slider.configure(
-            progress_color="#CFE6FD",
-            button_color="#011120",
-            button_hover_color="#A3BECC",
-            fg_color="#4F4F4F",
-            border_width=0
-        )
-        
-        for row in self.lights_panel.light_rows.values():
+        if self.bear_mode:
             
-            row.configure(
-                fg_color="#17191D",
-                border_color="#2B3138",
-                border_width=1   
-            )
-            
-            row.brightness_bar.configure(
-                progress_color="#6BAF92",
-                fg_color="#2A2A2A"
-            )
             
     def enable_bear_mode(self):
         self.configure(fg_color="#0B0F0D")
