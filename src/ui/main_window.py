@@ -100,6 +100,11 @@ class MainWindow(ctk.CTk):
             self.controls.glow.configure(
                 fg_color=theme.glow,
             )
+        else:
+            self.controls.bear_banner.grid_remove()
+            self.controls.glow.configure(
+                fg_color="transparent",
+            )
             
             
     def enable_bear_mode(self):
