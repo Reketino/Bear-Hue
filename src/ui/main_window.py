@@ -106,6 +106,8 @@ class MainWindow(ctk.CTk):
                 fg_color="transparent",
             )
             
+            self.scenes.set_bear_mode(self.bear_mode)
+            
             
     def enable_bear_mode(self):
         self.configure(fg_color="#0B0F0D")
