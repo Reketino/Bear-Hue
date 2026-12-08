@@ -108,6 +108,9 @@ class MainWindow(ctk.CTk):
             
             self.scenes.set_bear_mode(self.bear_mode)
             
+            self.brightness.slider.configure(
+                
+            )
             
     def enable_bear_mode(self):
         self.configure(fg_color="#0B0F0D")
