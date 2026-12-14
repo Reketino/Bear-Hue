@@ -110,7 +110,9 @@ class MainWindow(ctk.CTk):
             
             self.brightness.slider.configure(
                 progress_color=theme.slider_progress,
-                button_color=theme.slider_button
+                button_color=theme.slider_button,
+                button_hover_color=theme.slider_button_hover,
+                
             )
             
     def enable_bear_mode(self):
