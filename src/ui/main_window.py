@@ -112,7 +112,8 @@ class MainWindow(ctk.CTk):
                 progress_color=theme.slider_progress,
                 button_color=theme.slider_button,
                 button_hover_color=theme.slider_button_hover,
-                
+                fg_color=theme.slider_background,
+                border_width=0
             )
             
     def enable_bear_mode(self):
