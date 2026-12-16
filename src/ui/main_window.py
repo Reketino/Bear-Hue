@@ -113,8 +113,11 @@ class MainWindow(ctk.CTk):
                 button_color=theme.slider_button,
                 button_hover_color=theme.slider_button_hover,
                 fg_color=theme.slider_background,
-                border_width=0
+                border_width=0,
             )
+            
+            for row in self.lights_panel.light_rows.values():
+                row.set_bear_mode(self.bear_mode)
             
     def enable_bear_mode(self):
         self.configure(fg_color="#0B0F0D")
