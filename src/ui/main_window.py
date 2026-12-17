@@ -118,6 +118,11 @@ class MainWindow(ctk.CTk):
             
             for row in self.lights_panel.light_rows.values():
                 row.set_bear_mode(self.bear_mode)
+                
+                row.configure(
+                    fg_color=theme.card,
+                    
+                )
             
     def enable_bear_mode(self):
         self.configure(fg_color="#0B0F0D")
