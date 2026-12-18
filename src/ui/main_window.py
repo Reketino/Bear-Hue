@@ -121,7 +121,7 @@ class MainWindow(ctk.CTk):
                 
                 row.configure(
                     fg_color=theme.card,
-                    
+                    border_color=theme.border,
                 )
             
     def enable_bear_mode(self):
