@@ -124,6 +124,10 @@ class MainWindow(ctk.CTk):
                     border_color=theme.border,
                     border_width=0 if self.bear_mode else 1,
                 )
+                
+                row.brightness_bar.configure(
+                    
+                )
             
     def enable_bear_mode(self):
         self.configure(fg_color="#0B0F0D")
