@@ -126,7 +126,7 @@ class MainWindow(ctk.CTk):
                 )
                 
                 row.brightness_bar.configure(
-                    
+                    fg_color=theme.slider_background,
                 )
             
     def enable_bear_mode(self):
