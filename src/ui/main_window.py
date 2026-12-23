@@ -129,40 +129,7 @@ class MainWindow(ctk.CTk):
                     fg_color=theme.slider_background,
                     progress_color=theme.accent,
                 )
-            
-    def enable_bear_mode(self):
-        self.configure(fg_color="#0B0F0D")
-        self.controls.bear_banner.grid()
-        self.controls.glow.configure(
-            fg_color="#1f3d2b"
-        )
-        self.scenes.set_bear_mode(True)
-        bear_color = "#6BAF92"
-        self.brightness.slider.configure(
-            progress_color=bear_color,
-            button_color="#506D06",
-            button_hover_color= "#354A00"
-        )
-        for row in self.lights_panel.light_rows.values():
-            row.set_bear_mode(True)
-            row.configure(
-                fg_color="#18201B",
-                border_width=0
-            )
-            
-            row.brightness_bar.configure(
-                fg_color="#0E1310",
-                progress_color="#6BAF92"
-            )
-
-          
-    def disable_bear_mode(self):
-        self.controls.bear_banner.grid_remove()
-        for row in self.lights_panel.light_rows.values():
-            row.set_bear_mode(False)
-        self.apply_theme()
-        
-        
+                    
     def toggle_bear_mode(self):
         self.bear_mode = not self.bear_mode
        
@@ -172,10 +139,7 @@ class MainWindow(ctk.CTk):
                 self.bear_mode,
             )
             
-        if self.bear_mode:
-            self.enable_bear_mode()
-        else:
-            self.disable_bear_mode()    
+        self.apply_theme() 
     
            
     def refresh(self):
