@@ -163,6 +163,7 @@ class MainWindow(ctk.CTk):
         value = int(value)
         
         self.hue_service.set_all_brightness(value)
+        
         if self.bear_mode:
             color = self._get_bear_color(value)
             self.brightness.slider.configure(
