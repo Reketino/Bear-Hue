@@ -170,6 +170,7 @@ class MainWindow(ctk.CTk):
                 progress_color=color,
                 button_color=color
             )
+            
             for row in self.lights_panel.light_rows.values():
                 row.configure(border_color=color)
             soft_glow = "#1A221D"
