@@ -175,6 +175,7 @@ class MainWindow(ctk.CTk):
                 row.configure(border_color=color)
                 
             soft_glow = "#1A221D"
+            
             self.controls.glow.configure(fg_color=soft_glow)
             
     def open_settings(self):
