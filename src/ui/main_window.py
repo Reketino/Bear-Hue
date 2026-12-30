@@ -174,9 +174,7 @@ class MainWindow(ctk.CTk):
             for row in self.lights_panel.light_rows.values():
                 row.configure(border_color=color)
                 
-            soft_glow = "#1A221D"
-            
-            self.controls.glow.configure(fg_color=soft_glow)
+            self.controls.glow.configure(fg_color=self.theme.glow)
             
     def open_settings(self):
         SettingsWindow(
