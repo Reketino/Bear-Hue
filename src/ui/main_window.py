@@ -176,7 +176,7 @@ class MainWindow(ctk.CTk):
                 
             self.controls.glow.configure(fg_color=self.theme.glow)
             
-    def open_settings(self):
+    def open_settings(self) -> None:
         SettingsWindow(
             self,
             self.settings,
