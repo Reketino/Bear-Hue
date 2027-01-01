@@ -130,7 +130,7 @@ class MainWindow(ctk.CTk):
                     progress_color=theme.accent,
                 )
                     
-    def toggle_bear_mode(self):
+    def toggle_bear_mode(self) -> None:
         self.bear_mode = not self.bear_mode
        
         if self.settings.get("remember_bear_mode"): 
@@ -176,7 +176,7 @@ class MainWindow(ctk.CTk):
                 
             self.controls.glow.configure(fg_color=self.theme.glow)
             
-    def open_settings(self):
+    def open_settings(self) -> None:
         SettingsWindow(
             self,
             self.settings,
